@@ -1,0 +1,37 @@
+cost_code,branch_name,1 Leaver still holds licence,2 Bundle duplicate,3 Functional overlap,4 Unused 90+ days,5 Tier over-assignment,total_annual_value_aud
+CC-0701,Roads,13630,43400,7960,73200,41200,179390
+CC-0702,Bridges and Structures,22400,12400,6650,64780,7280,113510
+CC-0703,Water and Drainage,7960,27900,4450,49470,13640,103420
+CC-1001,Contact Centre,9420,0,0,58930,1900,70250
+CC-0801,Strategic Planning,14070,0,3090,19530,12760,49450
+CC-0603,Applications and Development,5260,0,0,31460,10520,47240
+CC-0601,Service Desk and End User Computing,0,0,0,39200,6160,45360
+CC-0803,Spatial and GIS,11910,0,0,14830,11260,38000
+CC-0602,Infrastructure and Cloud,0,0,0,26040,9000,35040
+CC-0802,Development Assessment,6390,0,7340,13610,4680,32020
+CC-0704,Project Management Office,1120,2250,890,20330,1520,26110
+CC-1102,Digital Content and Design,1650,3780,12630,7430,0,25490
+CC-1201,Data and Analytics,1380,3500,2650,10380,7360,25270
+CC-1003,Complaints and Feedback,3000,0,0,18000,2180,23180
+CC-1002,Community Engagement,3180,840,5310,12240,760,22330
+CC-0903,Asset Planning and Systems,3820,0,2250,9870,1300,17240
+CC-0605,ICT Governance and Asset Management,0,500,0,5250,9380,15130
+CC-1101,Media and Campaigns,0,3360,7140,1830,1140,13470
+CC-1202,Corporate Strategy and Performance,280,2500,500,7960,2200,13440
+CC-0604,Cyber Security,0,0,0,9030,3600,12630
+CC-0202,Management Accounting and Budget,280,2500,0,2560,380,5720
+CC-0501,Legal Services,1560,0,0,4000,0,5560
+CC-0201,Financial Accounting,420,1500,0,840,2560,5320
+CC-0401,Strategic Procurement,0,0,0,4860,380,5240
+CC-0402,Contract Management,1560,1000,0,2280,0,4840
+CC-0902,South Region Operations,150,0,0,750,3600,4500
+CC-0301,HR Operations,0,0,0,3110,380,3490
+CC-0901,North Region Operations,150,0,0,1440,1800,3390
+CC-1203,Research and Evaluation,770,250,0,1820,0,2840
+CC-0303,Learning and Capability,360,0,0,0,1800,2160
+CC-0101,Office of the Director-General,0,0,0,1840,0,1840
+CC-0102,Ministerial and Cabinet Services,0,0,0,1680,0,1680
+CC-0502,Risk and Compliance,420,0,0,700,380,1500
+CC-0503,Internal Audit,420,0,0,840,0,1260
+CC-0203,Payroll and Accounts Payable,0,0,0,420,760,1180
+CC-0302,Workforce Relations and Safety,420,0,0,420,0,840

@@ -1,0 +1,25 @@
+product_key,vendor,management_method,purchased,assigned,reclaimable,moved_out_by_tier,moved_in_by_tier,needed,elp_surplus,recommended_at_renewal,basis,unit_price_aud,current_annual_cost_aud,recommended_annual_cost_aud,annual_difference_aud,renewal_date
+M365_E5,Microsoft,integrated,1620,1505,14,54,0,1437,183,1509,Needed + 5% for new starters,1050,1701000,1584450,116550,2027-07-01
+M365_E3,Microsoft,integrated,341,317,5,0,0,312,29,328,Needed + 5% for new starters,670,228470,219760,8710,2027-07-01
+M365_F3,Microsoft,integrated,192,180,4,0,0,176,16,185,Needed + 5% for new starters,150,28800,27750,1050,2027-07-01
+POWERBI_PRO,Microsoft,integrated,75,70,63,0,0,7,68,8,Needed + 5% for new starters,250,18750,2000,16750,2027-07-01
+VISIO_P2,Microsoft,integrated,87,80,24,0,0,56,31,59,Needed + 5% for new starters,280,24360,16520,7840,2027-07-01
+PROJECT_P3,Microsoft,integrated,103,98,33,0,0,65,38,69,Needed + 5% for new starters,550,56650,37950,18700,2027-07-01
+ACROBAT_PRO,Adobe,vendor_console,494,466,155,0,0,311,183,327,Needed + 5% for new starters,420,207480,137340,70140,2027-03-01
+ADOBE_CC_ALLAPPS,Adobe,vendor_console,39,38,18,0,0,20,19,21,Needed + 5% for new starters,1650,64350,34650,29700,2027-03-01
+CANVA_TEAMS,Canva,vendor_console,57,56,17,0,0,39,18,41,Needed + 5% for new starters,180,10260,7380,2880,2027-05-01
+BLUEBEAM_REVU,Bluebeam,vendor_console,250,233,78,0,0,155,95,163,Needed + 5% for new starters,470,117500,76610,40890,2027-04-01
+DOCUSIGN,DocuSign,vendor_console,65,63,13,0,0,50,15,53,Needed + 5% for new starters,720,46800,38160,8640,2027-06-01
+AUTOCAD,Autodesk,vendor_console,115,110,50,0,24,84,31,89,Needed + 5% for new starters,3100,356500,275900,80600,2027-03-15
+AEC_COLLECTION,Autodesk,vendor_console,133,129,33,24,0,72,61,76,Needed + 5% for new starters,5600,744800,425600,319200,2027-03-15
+SKETCHUP_PRO,Trimble,vendor_console,52,49,6,0,0,43,9,46,Needed + 5% for new starters,540,28080,24840,3240,2027-08-01
+12D_MODEL,12d Solutions,licence_server,20,47,10,0,0,15,5,15,Peak concurrent 13 + 2 spare,6000,120000,90000,30000,2027-09-01
+ARCGIS_CREATOR,Esri,vendor_console,82,76,17,18,0,41,41,44,Needed + 5% for new starters,1070,87740,47080,40660,2027-06-30
+ARCGIS_VIEWER,Esri,vendor_console,168,157,42,0,18,133,35,140,Needed + 5% for new starters,150,25200,21000,4200,2027-06-30
+TABLEAU_CREATOR,Salesforce,vendor_console,35,34,7,8,0,19,16,20,Needed + 5% for new starters,1380,48300,27600,20700,2027-02-01
+TABLEAU_EXPLORER,Salesforce,vendor_console,37,34,7,0,0,27,10,29,Needed + 5% for new starters,770,28490,22330,6160,2027-02-01
+TABLEAU_VIEWER,Salesforce,vendor_console,50,48,15,0,8,41,9,44,Needed + 5% for new starters,280,14000,12320,1680,2027-02-01
+SALESFORCE_SERVICE,Salesforce,vendor_console,160,150,33,0,0,117,43,123,Needed + 5% for new starters,3000,480000,369000,111000,2027-10-01
+SERVICENOW_FULFILLER,ServiceNow,integrated,227,226,50,30,0,146,81,154,Needed + 5% for new starters,1800,408600,277200,131400,2027-11-01
+GITHUB_ENTERPRISE,GitHub,integrated,104,101,28,0,0,73,31,77,Needed + 5% for new starters,390,40560,30030,10530,2027-01-15
+JETBRAINS_APP,JetBrains,vendor_console,58,54,8,0,0,46,12,49,Needed + 5% for new starters,1200,69600,58800,10800,2027-05-15
